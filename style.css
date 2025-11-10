@@ -1,0 +1,61 @@
+#container{
+    /* border: 2px solid black; */
+    width: 900px ;
+    margin: 100px auto;
+}
+.black{
+    text-align: center;
+    font-size: xx-large;
+    font-style: italic;
+}
+
+
+td{
+    width: 40px;
+    height: 40px;
+    border: 2px solid black ;
+    text-align: center;
+    color: white;
+}
+#thirdrow, #secondrow, #firstrow, #textrow, #emptyrow, #emptyrow, #emptyrow{
+    empty-cells: hide;
+}
+.yellow{
+    background-color: rgb(219, 219, 26);
+}
+.orange{
+    background-color: orangered;
+}
+.blue{
+    background-color: rgb(0, 149, 255);
+}
+.lightorange{
+    background-color: lightcoral;
+}
+.lightgreen{
+    background-color: lightgreen;
+}
+.lightsalmon{
+    background-color: lightsalmon;
+}
+.green{
+   background-color: green;
+}
+.lightblue{
+    background-color: lightblue;
+}
+.gray{
+    background-color: rgb(85, 85, 85);
+}
+.dark{
+    background-color: rgb(2, 27, 58);
+}
+.light{
+    background-color: lightblue;
+}
+.purple{
+    background-color: rgb(153, 71, 230);
+}
+.pink{
+    background-color: rgba(255, 0, 111, 0.655);
+}
